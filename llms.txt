@@ -1,0 +1,16 @@
+# Nature Guide SEO/GEO information
+# Site: https://nature.techpawz.com/
+
+## Site topic
+Explore national parks, hiking trails, and natural wonders. Plan outdoor trips with route guides and seasonal tips.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD
+- Default image: /og-default.jpg
